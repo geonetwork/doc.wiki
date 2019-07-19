@@ -3,7 +3,6 @@
 * GeoNetwork (check capitalisation)
 * Metadata Catalog
 * Catalog Home Page
-* Click the sign-in link (separate from "signing in to the catalog")
 
 # Formatting
 
