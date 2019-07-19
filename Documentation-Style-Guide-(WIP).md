@@ -1,4 +1,8 @@
 # Preferred Terminology
 
-* **Metadata Catalog**
-* **Catalog Home Page**
+* Metadata Catalog
+* Catalog Home Page
+
+# Formatting
+
+* References to UI elements such as the sign-in button should be in bold to differentiate them from the surrounding text
