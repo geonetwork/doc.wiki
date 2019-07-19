@@ -2,7 +2,7 @@
 
 * Metadata Catalog
 * Catalog Home Page
-* The sign-in button (separate from "signing in to the catalog")
+* Click the sign-in link (separate from "signing in to the catalog")
 
 # Formatting
 
