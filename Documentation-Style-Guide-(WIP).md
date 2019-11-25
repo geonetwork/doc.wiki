@@ -3,6 +3,7 @@
 * GeoNetwork (check capitalisation)
 * Metadata Catalog
 * Catalog Home Page
+* Sub-Portal
 
 # Formatting
 
