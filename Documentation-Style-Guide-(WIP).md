@@ -1,6 +1,6 @@
 # Preferred Terminology
 
-* GeoNetwork (check capitalisation)
+* GeoNetwork (check capitalisation - use `|project_name|` variable)
 * Metadata Catalog
 * Catalog Home Page
 * Sub-Portal
