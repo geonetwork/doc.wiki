@@ -22,6 +22,26 @@ Please keep page names simple to avoid punctuation. Punctuation is converted to 
 
 Thanks!
 
+# wiki images
+
+To manage images, information to the right to clone the wiki locally.
+
+```bash
+git clone https://github.com/geonetwork/doc.wiki.git
+```
+
+You can then manage images and files associated with each page:
+```
+git add images/logo.png
+git commit -m "added logo"
+git push
+```
+
+And use the image in markdown content:
+```
+![Alt text](images/logo.png)
+```
+
 # Preferred Terminology
 
 See documentation guide [terminology conventions](https://docs.geonetwork-opensource.org/4.4/devel/docs/style/#terminology-conventions):
