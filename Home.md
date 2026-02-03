@@ -1,7 +1,5 @@
 Welcome to the Geonetwork Documentation wiki!
 
-![GeoNetwork](images/logo.png)
-
 Before you start:
 
 * [[Wiki Style Guide]]
@@ -17,3 +15,4 @@ External resources:
 * https://docs.geonetwork-opensource.org/latest/
 * https://docs.geonetwork-opensource.org/stable/
 
+![GeoNetwork](images/logo.png)
