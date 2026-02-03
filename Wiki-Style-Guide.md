@@ -6,6 +6,22 @@ The main documentation uses markdown, allowing wiki content to be used to protot
 
 * [Documentation Guide](https://docs.geonetwork-opensource.org/latest/devel/docs/)
 
+# wiki page names and linking
+
+When page names are simple they directly work as a link, or you can provide your own link text:
+```markdown
+[[My Page]]
+[please check out my new page](My Page)
+```
+
+Please keep page names simple to avoid punctuation. Punctuation is converted to to ``-`` when linking - so these are the same:
+```markdown
+[[Page Name]]
+[[page-name]]
+```
+
+Thanks!
+
 # Preferred Terminology
 
 See documentation guide [terminology conventions](https://docs.geonetwork-opensource.org/4.4/devel/docs/style/#terminology-conventions):
